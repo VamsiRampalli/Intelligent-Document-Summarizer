@@ -20,3 +20,9 @@ cd intelligent-document-summarizer
 python -m venv .venv
 source .venv/bin/activate    # On Windows: .venv\Scripts\activate
 pip install -r requirements.txt
+
+Summarize from a file:
+python main.py file data/sample_text.txt --length medium
+
+Summarize from a URL:
+python main.py url "https://www.bbc.com/news/science-environment-56837908" --length short
